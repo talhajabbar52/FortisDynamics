@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="Home_style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ERP Solution</title>
+    <style>
+      #Login_From {
+        width: 400px;
+        margin: 110px auto;
+        padding: 20px;
+        padding-top: 10%;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        border-style: rounded;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      #password {
+        width: 103%;
+        padding: 10px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        border-style: rounded;
+      }
+      #username {
+        width: 103%;
+        padding: 10px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        border-style: rounded;
+      }
+      #Loginbutton {
+        width: 100%;
+        padding: 10px;
+        background-color: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      #Loginbutton:hover {
+        background-color: #0056b3;
+      }
+      #Loginbutton:focus {
+        outline: none;
+      }
+      #Loginbutton:active {
+        background-color: #004085;
+      }
+      #Loginbutton:disabled {
+        background-color: #ccc;
+        cursor: not-allowed;
+      }
+      #Loginbutton:disabled:hover {
+        background-color: #ccc;
+      }
+      #Signup {
+        display: block;
+        text-align: center;
+        margin-top: 10px;
+        color: #007bff;
+        text-decoration: none;
+      }
+      #signup:hover {
+        text-decoration: underline;
+      }
+      #label_UN {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+      }
+      #label_PW {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+      }
+      .icon {
+        position: relative;
+        position: relative;
+        display: inline-block;
+      }
+
+      .Icon {
+        position: relative;
+        width: auto; /* Adjust as needed */
+      }
+
+      .Icon input {
+        width: 100%;
+        padding-right: 40px; /* Space for the icon */
+        box-sizing: border-box;
+      }
+
+      #togglePassword {
+        position: absolute;
+        right: 0px;
+        top: 65%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        color: #666;
+      }
+
+      #togglePassword:hover {
+        color: #000;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">Fortis Dynamics</div>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="Modules.HTML">Modules</a>
+        <a href="#">Reports</a>
+        <a href="#">Support</a>
+        <a href="#">Login</a>
+      </div>
+    </nav>
+    <section>
+      <form id="Login_From">
+        <h6>Login to your account</h6>
+        <div class="Username">
+          <label for="username" id="label_UN">Username:</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="User Name"
+          />
+        <i class="fa-regular fa-envelope"></i>
+
+        </div>
+        <label for="username" id="label_UN">Username:</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="User Name"
+        />
+        <div class="Icon">
+          <label for="password" id="label_PW">Password:</label>
+          <input
+            type="Password"
+            id="password"
+            name="password"
+            placeholder="Password"
+            autocomplete="current-password"
+          />
+          <i
+            class="fa fa-eye"
+            id="togglePassword"
+            onclick="togglePasswordVisibility()"
+          ></i>
+        </div>
+
+        <button type="submit" id="Loginbutton">Login</button>
+        <a href="#" id="Signup">SignUp</a>
+      </form>
+    </section>
+    <script src="Login.js"></script>
+  </body>
+</html>
